@@ -88,3 +88,71 @@ img {
     padding: 10px;
   }
 }
+/* --- MOBILE FIX - FINAL --- */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  /* Top header full width */
+  header, .header, .top, .navbar, .nav-bar {
+    width: 100% !important;
+    max-width: 100% !important;
+    text-align: center;
+  }
+
+  /* Orange menu - make it wrap to 2 lines */
+  nav, .nav, .navbar, .menu {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    width: 100% !important;
+    overflow: visible !important;
+    gap: 8px !important;
+    padding: 10px 5px !important;
+  }
+
+  nav a, .nav a, .navbar a {
+    font-size: 14px !important;
+    padding: 6px 8px !important;
+    white-space: nowrap;
+  }
+
+  /* Product area full width */
+  .container, main, .products, .product-grid, .grid, .shop, .best-sellers {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 10px !important;
+    margin: 0 !important;
+    display: block !important;
+  }
+
+  /* Every product card = full width, one per row */
+  .product, .card, .box, .item, .product-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 15px 0 !important;
+  }
+
+  .product img, .card img {
+    width: 100% !important;
+    height: 220px !important;
+    object-fit: cover !important;
+  }
+
+  h1 { font-size: 22px !important; }
+  h2 { font-size: 20px !important; }
+}
