@@ -65,3 +65,26 @@ button {
   margin-top: 20px;
 }
 span.orange { color: #ff6600; }
+img {
+  max-width: 100%;
+  height: auto;
+}
+@media (max-width: 700px) {
+  .nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .box, .card, .product {
+    width: 100% !important;
+    margin: 10px 0 !important;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .container {
+    padding: 10px;
+  }
+}
